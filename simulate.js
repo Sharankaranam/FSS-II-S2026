@@ -1,5 +1,5 @@
 const fs = require('fs');
-global.window = {};
+global.window = { addEventListener: ()=>{} };
 
 // Mock DOM
 global.document = {
